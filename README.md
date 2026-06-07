@@ -285,7 +285,7 @@ Refer to:
 Demo Recording:
 
 ```text
-<Add Demo Video Link Here>
+https://drive.google.com/file/d/1gSWXALMRQXW_ODzoY5erzUNuK8RclGdv/view?usp=sharing
 ```
 
 ---
