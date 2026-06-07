@@ -13,6 +13,7 @@ export const loginUser = async (correlationId, email, password) => {
       message: "Operation: Authenticate user creds...",
     });
 
+    console.log(correlationId, email, password)
     const user = await finduserByEmail(correlationId, email);
     if (!user) {
       throw new AppError("No user found with this email!", 404, "NOT_FOUND");

@@ -16,8 +16,4 @@ export const config = {
   DISCOVERY_SERVICE_HOST: process.env.DISCOVERY_SERVICE_HOST || "localhost",
   DISCOVERY_SERVICE_PORT: process.env.DISCOVERY_SERVICE_PORT || "8500",
   HEALTH_CHECK_INTERVAL: process.env.HEALTH_CHECK_INTERVAL || "10s",
-
-  AUTH_SERVICE_URL: process.env.AUTH_SERVICE_URL || "",
-  EMPLOYEE_SERVICE_URL: process.env.EMPLOYEE_SERVICE_URL || "",
-  LEAVE_SERVICE_URL: process.env.LEAVE_SERVICE_URL || "",
 };

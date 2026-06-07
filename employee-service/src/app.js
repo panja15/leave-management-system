@@ -56,9 +56,11 @@ app.listen(config.PORT, async () => {
   await connectDB();
   await seedData();
 
+  let randomId = Math.floor(1000 + Math.random() * 9000);
+
   await discovery.registerService({
     name: config.SERVICE_NAME,
-    id: `${config.SERVICE_NAME}-${config.PORT}`,
+    id: `${config.SERVICE_NAME}-${config.PORT}-${randomId}`,
     address: config.SERVICE_HOST,
     port: config.PORT,
   });

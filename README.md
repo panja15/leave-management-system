@@ -18,10 +18,6 @@ A microservices-based Leave Management System built using Node.js, Express.js, M
 
 ---
 
-## Architecture
-
-![Architecture Diagram](./architecture-diagram.jpg)
-
 ### Services
 
 | Service                | Port  |
@@ -51,6 +47,88 @@ A microservices-based Leave Management System built using Node.js, Express.js, M
 
 ---
 
+## Documentation
+
+| Document | Purpose |
+|-----------|----------|
+| `README.md` | Project setup and execution guide |
+| `docs/DESIGN_DOCUMENT.md` | Architecture, assumptions, and inter-service communication |
+| `docs/API_DOCUMENTATION.pdf` | Complete API reference with request/response samples |
+| `docs/Leave Management System.postman_collection.json` | Postman collection for API testing |
+| `docs/DOCKER_LINKS` | Docker image links |
+| `docs/architecture-diagram.png` | System architecture diagram |                                                                                      |
+
+---
+
+## Design Documentation
+
+For detailed system design and architecture information, refer to:
+
+```text
+docs/DESIGN_DOCUMENT.md
+```
+
+This document covers:
+
+* Architecture Overview
+* Service Responsibilities
+* Inter-Service Communication
+* RabbitMQ Event Flow
+* Circuit Breaker Design
+* Cross-Cutting Concerns
+* Assumptions
+* Future Enhancements
+
+---
+
+## Postman Collection
+
+The Postman collection is also included for API testing and validation:
+
+```text
+docs/Leave Management System.postman_collection.json
+```
+
+The collection includes:
+
+* Authentication APIs
+* Employee APIs
+* Leave Management APIs
+* Request Examples
+* Success Responses
+* Error Responses
+* Authorization Requirements
+* Business Use Cases
+
+Import the collection into Postman and use the generated documentation view for detailed endpoint information.
+
+---
+
+## Architecture Diagram
+
+The architecture diagram can be found at:
+
+```text
+docs/architecture-diagram.png
+```
+
+The diagram illustrates:
+
+* API Gateway
+* Auth Service
+* Employee Service
+* Leave Service
+* Notification Service
+* Consul Service Discovery
+* RabbitMQ Event-Driven Communication
+* Circuit Breaker Integration
+* Database Ownership
+* Request Flow
+* Event Flow
+
+---
+
+
 ## Setup Instructions
 
 ### Prerequisites
@@ -62,7 +140,7 @@ A microservices-based Leave Management System built using Node.js, Express.js, M
 ### Clone Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/panja15/leave-management-system.git
 cd leave-management-system
 ```
 
@@ -70,16 +148,10 @@ cd leave-management-system
 
 Copy the example environment files for each service:
 
-```bash
-cp auth-service/.env.example auth-service/.env
-
-cp employee-service/.env.example employee-service/.env
-
-cp leave-service/.env.example leave-service/.env
-
-cp notification-service/.env.example notification-service/.env
-
-cp api-gateway/.env.example api-gateway/.env
+```
+Refer docs/CONFIG.md
+* create a file .env.development and update the config
+* save the file in location ./<service-name>/src/config
 ```
 
 Update the values as required.
@@ -110,52 +182,7 @@ docker compose down
 
 ## Environment Variables
 
-### API Gateway
-
-```env
-PORT=3000
-JWT_SECRET=your_jwt_secret
-CONSUL_HOST=consul
-CONSUL_PORT=8500
-```
-
-### Auth Service
-
-```env
-PORT=3001
-JWT_SECRET=your_jwt_secret
-MONGO_URI=mongodb://localhost:27017/auth-db
-CONSUL_HOST=consul
-CONSUL_PORT=8500
-```
-
-### Employee Service
-
-```env
-PORT=3002
-MONGO_URI=mongodb://localhost:27017/employee-db
-CONSUL_HOST=consul
-CONSUL_PORT=8500
-```
-
-### Leave Service
-
-```env
-PORT=3003
-MONGO_URI=mongodb://localhost:27017/leave-db
-RABBITMQ_URL=amqp://rabbitmq:5672
-CONSUL_HOST=consul
-CONSUL_PORT=8500
-```
-
-### Notification Service
-
-```env
-PORT=3004
-RABBITMQ_URL=amqp://rabbitmq:5672
-CONSUL_HOST=consul
-CONSUL_PORT=8500
-```
+* Refer `docs/CONFIG.md`
 
 ---
 

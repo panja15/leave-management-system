@@ -20,9 +20,10 @@ services:
     restart: unless-stopped
     env_file:
       - ./auth-service/src/config/.env.development
-    container_name: auth-service
     ports:
-      - "3001:3001"
+      - "8081-8082:3001"
+    deploy:
+      replicas: 2
     depends_on:
       - consul
 
@@ -33,9 +34,10 @@ services:
     restart: unless-stopped
     env_file:
       - ./employee-service/src/config/.env.development
-    container_name: employee-service
     ports:
-      - "3002:3002"
+      - "8083-8084:3002"
+    deploy:
+      replicas: 2
     depends_on:
       - consul
 

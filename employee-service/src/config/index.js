@@ -10,14 +10,9 @@ export const config = {
   LOG_LEVEL: process.env.LOG_LEVEL || "info",
   LOG_FILE_PATH: process.env.LOG_FILE_PATH || "logs/app.log",
   
-  JWT_SECRET: process.env.JWT_SECRET || "",
   INTERNAL_SECRET: process.env.INTERNAL_SECRET || "",
 
   DISCOVERY_SERVICE_HOST: process.env.DISCOVERY_SERVICE_HOST || "localhost",
   DISCOVERY_SERVICE_PORT: process.env.DISCOVERY_SERVICE_PORT || "8500",
   HEALTH_CHECK_INTERVAL: process.env.HEALTH_CHECK_INTERVAL || "10s",
-
-  AUTH_SERVICE_URL: process.env.AUTH_SERVICE_URL || "",
-  EMPLOYEE_SERVICE_URL: process.env.EMPLOYEE_SERVICE_URL || "",
-  LEAVE_SERVICE_URL: process.env.LEAVE_SERVICE_URL || "",
 };
