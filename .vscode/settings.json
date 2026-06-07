@@ -1,0 +1,4 @@
+{
+    "js/ts.suggest.completeFunctionCalls": true,
+    "js/ts.updateImportsOnFileMove.enabled": "always"
+}

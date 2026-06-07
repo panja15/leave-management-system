@@ -1,0 +1,17 @@
+export const config = {
+  NODE_ENV: process.env.NODE_ENV || "development",
+  PORT: Number(process.env.PORT) || 3000,
+  SERVICE_NAME: process.env.SERVICE_NAME || "UnknownService",
+  SERVICE_HOST: process.env.SERVICE_HOST || "localhost",
+  SERVICE_HEALTH_URL: process.env.SERVICE_HEALTH_URL || "",
+
+  LOG_LEVEL: process.env.LOG_LEVEL || "info",
+  LOG_FILE_PATH: process.env.LOG_FILE_PATH || "logs/app.log",
+  
+  JWT_SECRET: process.env.JWT_SECRET || "",
+  INTERNAL_SECRET: process.env.INTERNAL_SECRET || "",
+
+  DISCOVERY_SERVICE_HOST: process.env.DISCOVERY_SERVICE_HOST || "localhost",
+  DISCOVERY_SERVICE_PORT: process.env.DISCOVERY_SERVICE_PORT || "8500",
+  HEALTH_CHECK_INTERVAL: process.env.HEALTH_CHECK_INTERVAL || "10s",
+};

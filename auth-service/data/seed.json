@@ -1,0 +1,121 @@
+[
+  {
+    "employee_code": "EMP001",
+    "email": "admin@company.com",
+    "role": "ADMIN",
+    "is_active": true,
+    "last_login_at": null
+  },
+  {
+    "employee_code": "EMP002",
+    "email": "manager1@company.com",
+    "role": "MANAGER",
+    "is_active": true,
+    "last_login_at": null
+  },
+  {
+    "employee_code": "EMP004",
+    "email": "manager3@company.com",
+    "role": "MANAGER",
+    "is_active": true,
+    "last_login_at": null
+  },
+  {
+    "employee_code": "EMP005",
+    "email": "employee1@company.com",
+    "role": "EMPLOYEE",
+    "is_active": true,
+    "last_login_at": null
+  },
+  {
+    "employee_code": "EMP006",
+    "email": "employee2@company.com",
+    "role": "EMPLOYEE",
+    "is_active": true,
+    "last_login_at": null
+  },
+  {
+    "employee_code": "EMP007",
+    "email": "employee3@company.com",
+    "role": "EMPLOYEE",
+    "is_active": true,
+    "last_login_at": null
+  },
+  {
+    "employee_code": "EMP008",
+    "email": "employee4@company.com",
+    "role": "EMPLOYEE",
+    "is_active": true,
+    "last_login_at": null
+  },
+  {
+    "employee_code": "EMP010",
+    "email": "employee6@company.com",
+    "role": "EMPLOYEE",
+    "is_active": true,
+    "last_login_at": null
+  },
+  {
+    "employee_code": "EMP011",
+    "email": "employee7@company.com",
+    "role": "EMPLOYEE",
+    "is_active": true,
+    "last_login_at": null
+  },
+  {
+    "employee_code": "EMP012",
+    "email": "employee8@company.com",
+    "role": "EMPLOYEE",
+    "is_active": true,
+    "last_login_at": null
+  },
+  {
+    "employee_code": "EMP013",
+    "email": "employee9@company.com",
+    "role": "EMPLOYEE",
+    "is_active": true,
+    "last_login_at": null
+  },
+  {
+    "employee_code": "EMP014",
+    "email": "employee10@company.com",
+    "role": "EMPLOYEE",
+    "is_active": true,
+    "last_login_at": null
+  },
+  {
+    "employee_code": "EMP016",
+    "email": "employee12@company.com",
+    "role": "EMPLOYEE",
+    "is_active": true,
+    "last_login_at": null
+  },
+  {
+    "employee_code": "EMP017",
+    "email": "employee13@company.com",
+    "role": "EMPLOYEE",
+    "is_active": true,
+    "last_login_at": null
+  },
+  {
+    "employee_code": "EMP018",
+    "email": "employee14@company.com",
+    "role": "EMPLOYEE",
+    "is_active": true,
+    "last_login_at": null
+  },
+  {
+    "employee_code": "EMP019",
+    "email": "employee15@company.com",
+    "role": "EMPLOYEE",
+    "is_active": true,
+    "last_login_at": null
+  },
+  {
+    "employee_code": "EMP020",
+    "email": "employee16@company.com",
+    "role": "EMPLOYEE",
+    "is_active": true,
+    "last_login_at": null
+  }
+]

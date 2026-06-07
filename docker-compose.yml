@@ -1,0 +1,84 @@
+services:
+  consul:
+    image: hashicorp/consul:latest
+    container_name: consul
+    ports:
+      - "8500:8500"
+    command: agent -dev -client=0.0.0.0
+
+  rabbitmq:
+    image: rabbitmq:4-management
+    container_name: rabbitmq
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+
+  auth-service:
+    build:
+      context: ./auth-service
+    image: rajMagneto/auth-service:latest
+    restart: unless-stopped
+    env_file:
+      - ./auth-service/src/config/.env.development
+    container_name: auth-service
+    ports:
+      - "3001:3001"
+    depends_on:
+      - consul
+
+  employee-service:
+    build:
+      context: ./employee-service
+    image: rajMagneto/employee-service:latest
+    restart: unless-stopped
+    env_file:
+      - ./employee-service/src/config/.env.development
+    container_name: employee-service
+    ports:
+      - "3002:3002"
+    depends_on:
+      - consul
+
+  leave-service:
+    build:
+      context: ./leave-service
+    image: rajMagneto/leave-service:latest
+    restart: unless-stopped
+    env_file:
+      - ./leave-service/src/config/.env.development
+    container_name: leave-service
+    ports:
+      - "3003:3003"
+    depends_on:
+      - consul
+      - rabbitmq
+
+  notification-service:
+    build:
+      context: ./notification-service
+    image: rajMagneto/notification-service:latest
+    restart: unless-stopped
+    env_file:
+      - ./notification-service/src/config/.env.development
+    container_name: notification-service
+    ports:
+      - "3004:3004"
+    depends_on:
+      - consul
+      - rabbitmq
+
+  api-gateway:
+    build:
+      context: ./api-gateway
+    image: rajMagneto/api-gateway:latest
+    restart: unless-stopped
+    env_file:
+      - ./api-gateway/src/config/.env.development
+    container_name: api-gateway
+    ports:
+      - "3000:3000"
+    depends_on:
+      - consul
+      - auth-service
+      - employee-service
+      - leave-service
