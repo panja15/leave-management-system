@@ -10,7 +10,7 @@ The solution follows domain-driven service separation, asynchronous event-driven
 
 # 2. Architecture Overview
 
-![Architecture Diagram](./architecture-diagram.png)
+![Architecture Diagram](./architecture-diagram.jpg)
 
 ## Core Components
 
